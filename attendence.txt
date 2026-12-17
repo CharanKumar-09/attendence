@@ -1,3 +1,4 @@
 total strength 54
 
 no .of boys present=26
+no.of girls=28
